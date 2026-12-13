@@ -4,7 +4,7 @@
 
 
 
-[![Casual Maintenance Intended](https://casuallymaintained.tech/badge.svg)](https://casuallymaintained.tech/)
+
 
 <br>
 
